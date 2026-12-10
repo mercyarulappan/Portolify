@@ -1,0 +1,90 @@
+:root{
+  --pine:#0f3d2e; --pine-deep:#082a20; --berry:#c0262d; --gold:#f2c14e; --snow:#f7fbff; --muted:#b9d3c6;
+  --panel:rgba(8,42,32,.78); --line:rgba(242,193,78,.28);
+  --head:'Mountains of Christmas',Georgia,serif; --body:'Nunito',system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:500 1rem/1.75 var(--body);color:var(--snow);min-height:100vh;
+  background:radial-gradient(ellipse at 50% -10%,#1d6a4d 0,var(--pine) 45%,var(--pine-deep) 100%);background-attachment:fixed}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+#snow{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+
+/* String lights */
+.lights{position:fixed;top:0;left:0;right:0;height:46px;z-index:20;display:flex;justify-content:space-between;pointer-events:none;
+  background:linear-gradient(transparent 6px,rgba(0,0,0,0) 0);}
+.lights::before{content:"";position:absolute;left:0;right:0;top:4px;height:2px;background:#071c15}
+.bulb{width:12px;height:18px;border-radius:50% 50% 55% 55%;margin-top:6px;position:relative;background:var(--c);box-shadow:0 0 12px 3px var(--c);animation:glow 2.4s ease-in-out infinite;animation-delay:var(--d)}
+.bulb::before{content:"";position:absolute;top:-5px;left:3px;width:6px;height:6px;background:#071c15;border-radius:1px}
+@keyframes glow{0%,100%{opacity:1}50%{opacity:.35}}
+
+/* Nav */
+.bar{position:sticky;top:50px;z-index:10;max-width:1000px;margin:60px auto 0;width:calc(100% - 32px);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;align-items:center;padding:12px 26px;background:var(--panel);backdrop-filter:blur(8px);border:2px solid var(--line);border-radius:999px}
+.brand{font-family:var(--head);font-size:1.5rem;color:var(--gold)}
+.bar nav{display:flex;flex-wrap:wrap;gap:4px 24px;font-weight:700;font-size:.92rem}
+.bar nav a:hover{color:var(--gold)}
+
+main,.foot{position:relative;z-index:1;max-width:1000px;margin:0 auto;padding:0 28px}
+section{padding:76px 0 4px}
+h1,h2,h3{font-family:var(--head);line-height:1.15}
+h2{font-size:2.3rem;color:var(--gold);margin-bottom:28px}
+h3{font-size:1.55rem;margin-bottom:4px}
+
+/* Hero */
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:44px;align-items:center;padding-top:70px}
+.greet{color:var(--gold);font-weight:700}
+h1{font-size:clamp(2.6rem,7vw,4.4rem);margin:4px 0 16px}
+.intro{color:var(--muted);max-width:46ch;margin-bottom:28px}
+.cta{display:inline-block;background:var(--berry);color:#fff;font-weight:700;padding:14px 32px;border-radius:999px;border:3px solid var(--gold);box-shadow:0 6px 0 #7e1519;transition:transform .15s,box-shadow .15s}
+.cta:hover{transform:translateY(3px);box-shadow:0 3px 0 #7e1519}
+
+/* Wreath photo: the memorable moment */
+.wreath{position:relative;width:min(100%,340px);aspect-ratio:1;justify-self:center;border-radius:50%;padding:30px;
+  background:conic-gradient(from 20deg,#1f7a4f,#0c5a38,#2e9a62,#0c5a38,#1f7a4f,#0c5a38,#2e9a62,#1f7a4f);
+  box-shadow:0 0 0 4px #082a20,0 20px 50px rgba(0,0,0,.45)}
+.photo{position:relative;width:100%;height:100%;border-radius:50%;overflow:hidden;background:linear-gradient(160deg,#2a5d49,#0a2a20);border:4px solid var(--snow)}
+.photo svg{position:absolute;inset:0;fill:#0a2a20;opacity:.7}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.berry{position:absolute;width:20px;height:20px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ff7b7b,var(--berry) 60%,#7e1519);box-shadow:0 2px 4px rgba(0,0,0,.4)}
+.b1{top:14%;left:10%}.b2{top:8%;right:22%}.b3{bottom:16%;right:7%}.b4{bottom:9%;left:26%}
+.bow{position:absolute;left:50%;bottom:-14px;width:78px;height:44px;transform:translateX(-50%);
+  background:
+   radial-gradient(circle at 50% 50%,#a81f25 0 9px,transparent 10px),
+   linear-gradient(35deg,transparent 40%,var(--berry) 41%) left/50% 100% no-repeat,
+   linear-gradient(-35deg,transparent 40%,var(--berry) 41%) right/50% 100% no-repeat;
+  filter:drop-shadow(0 3px 2px rgba(0,0,0,.4))}
+
+/* Gift cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:24px}
+.gift{position:relative;overflow:hidden;border-radius:14px;padding:30px 24px 24px;display:flex;flex-direction:column;gap:8px;background:var(--c1);border:2px solid rgba(255,255,255,.18)}
+.gift::before,.gift::after{content:"";position:absolute;background:var(--c2);opacity:.9}
+.gift::before{top:0;bottom:0;right:22px;width:14px}
+.gift::after{left:0;right:0;top:0;height:14px}
+.gift h3,.gift p,.gift b{position:relative;z-index:1}
+.gift p{font-size:.92rem;color:rgba(255,255,255,.88)}
+.gift b{margin-top:auto;padding-top:10px;color:var(--snow)}
+.gift.red{--c1:#a81f25;--c2:var(--gold)}
+.gift.gold{--c1:#946a14;--c2:var(--snow)}
+.gift.green{--c1:#17604a;--c2:var(--berry)}
+.gift:hover{transform:rotate(-1deg) translateY(-3px)}
+.gift{transition:transform .2s}
+
+/* Skills as baubles */
+.baubles{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:14px}
+.baubles li{font-weight:700;padding:12px 22px;border-radius:999px;color:#fff;box-shadow:inset 0 -5px 0 rgba(0,0,0,.2),0 4px 10px rgba(0,0,0,.3);position:relative}
+.baubles li::before{content:"";position:absolute;top:-7px;left:50%;width:10px;height:8px;background:var(--gold);transform:translateX(-50%);border-radius:2px 2px 0 0}
+.o1{background:var(--berry)}.o2{background:#1f7a4f}.o3{background:#b88a1e}.o4{background:#4b63b8}
+
+/* Christmas cards */
+.xcard{margin:0;background:var(--snow);color:#173b2e;border-radius:12px;padding:26px 24px;border-top:10px solid var(--berry);display:flex;flex-direction:column;gap:12px;box-shadow:0 8px 20px rgba(0,0,0,.3)}
+.xcard:nth-child(even){border-top-color:#1f7a4f}
+.xcard footer{margin-top:auto;font-weight:700;font-size:.88rem;color:#7e1519}
+
+.contact{text-align:center;padding-bottom:30px}
+.contact p{color:var(--muted);max-width:46ch;margin:0 auto 28px}
+.social{display:flex;gap:22px;justify-content:center;margin-top:26px;font-weight:700;color:var(--gold)}
+.foot{text-align:center;padding-top:36px;padding-bottom:40px;color:var(--muted);font-size:.85rem}
+
+@media(max-width:760px){.hero{grid-template-columns:1fr}.wreath{order:-1;width:250px;justify-self:start}.bar{border-radius:18px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
