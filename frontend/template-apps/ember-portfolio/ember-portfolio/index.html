@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name | UI/UX Designer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></symbol>
+  <symbol id="i-in" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><path d="M2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></symbol>
+  <symbol id="i-dr" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8.56 2.75c4.37 6.03 6.02 9.42 8.03 17.72m2.54-15.38c-3.72 4.35-8.94 5.66-16.88 5.85m19.5 1.9c-3.5-.93-6.63-.82-8.94 0-2.58.92-5.01 2.86-7.44 6.32"/></symbol>
+</svg>
+
+<div class="frame">
+  <header class="top">
+    <a class="logo" href="#home">LOGO</a>
+    <nav aria-label="Main">
+      <a class="on" href="#home">Home</a><a href="#services">Services</a><a href="#about">About me</a><a href="#portfolio">Portfolio</a><a href="#contact">Contact me</a>
+    </nav>
+    <a class="btn solid sm" href="#contact">Hire Me</a>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <p class="hi">Hi I am</p>
+      <p class="name">Your Name</p>
+      <h1>UI/UX designer</h1>
+      <div class="social">
+        <a href="#" aria-label="Instagram"><svg><use href="#i-ig"/></svg></a>
+        <a href="#" aria-label="LinkedIn"><svg><use href="#i-in"/></svg></a>
+        <a href="#" aria-label="Dribbble"><svg><use href="#i-dr"/></svg></a>
+        <a href="#" aria-label="Behance" class="be">Bē</a>
+      </div>
+      <div class="cta-row">
+        <a class="btn solid" href="#contact">Hire Me</a>
+        <a class="btn ghost" href="cv.pdf" download>Download CV</a>
+      </div>
+      <dl class="stats">
+        <div><dt data-to="5">5+</dt><dd>Experiences</dd></div>
+        <div><dt data-to="20">20+</dt><dd>Project done</dd></div>
+        <div><dt data-to="80">80+</dt><dd>Happy Clients</dd></div>
+      </dl>
+    </div>
+    <div class="disc">
+      <svg class="ghost-person" viewBox="0 0 100 120" aria-hidden="true"><circle cx="50" cy="38" r="19"/><path d="M8 120c0-30 18-48 42-48s42 18 42 48z"/></svg>
+      <img src="photo.png" alt="Portrait of Your Name" onerror="this.remove()">
+    </div>
+  </section>
+</div>
+
+<main>
+  <section id="services">
+    <h2>Services</h2>
+    <div class="cards">
+      <article><h3>UI design</h3><p>Clean, accessible interfaces for web and mobile apps.</p></article>
+      <article><h3>UX research</h3><p>User interviews, flows and wireframes that find the real problem.</p></article>
+      <article><h3>Prototyping</h3><p>Clickable Figma prototypes you can test before any code is written.</p></article>
+      <article><h3>Front-end build</h3><p>Responsive HTML, CSS and JavaScript from approved designs.</p></article>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div>
+      <h2>About me</h2>
+      <p>Write two or three short sentences about who you are, how you work and what you care about in design.</p>
+      <p>Add one line about what you are looking for next: a full-time role, freelance projects or collaboration.</p>
+    </div>
+    <ul class="tools"><li>Figma</li><li>Adobe XD</li><li>Photoshop</li><li>Illustrator</li><li>HTML &amp; CSS</li><li>React</li></ul>
+  </section>
+
+  <section id="portfolio">
+    <h2>Portfolio</h2>
+    <div class="works">
+      <a class="work" href="#"><span>Project name</span><small>Mobile app</small></a>
+      <a class="work" href="#"><span>Project name</span><small>Dashboard</small></a>
+      <a class="work" href="#"><span>Project name</span><small>Website redesign</small></a>
+      <a class="work" href="#"><span>Project name</span><small>Brand identity</small></a>
+      <a class="work" href="#"><span>Project name</span><small>E-commerce</small></a>
+      <a class="work" href="#"><span>Project name</span><small>Case study</small></a>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Have a project in mind?</h2>
+    <p>Send me an email and I will reply within two days.</p>
+    <a class="btn solid" href="mailto:you@example.com">you@example.com</a>
+  </section>
+</main>
+<footer>&copy; <span id="yr"></span> Your Name</footer>
+<script type="module" src="./script.js"></script>
+</body>
+</html>

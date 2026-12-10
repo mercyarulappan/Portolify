@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name — Creative Developer</title>
+<meta name="description" content="Portfolio of a creative developer, presented as a game HUD.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<canvas id="scene" aria-hidden="true"></canvas>
+<div class="vignette"></div>
+
+<header class="topbar">
+  <div class="lvl"><b id="lvl">01</b> LVL <span class="xp"><i id="xpbar"></i></span></div>
+  <nav>
+    <button data-panel="quests" class="on">Quests</button>
+    <button data-panel="inventory">Inventory</button>
+    <button data-panel="log">Mission log</button>
+    <button data-panel="contact">Contact</button>
+  </nav>
+  <div class="clock">Local time <b id="clock">--:--</b></div>
+</header>
+
+<aside class="profile">
+  <div class="avatar"><canvas id="avatar" width="120" height="120"></canvas></div>
+  <dl>
+    <dt>Name</dt><dd>Your Name</dd>
+    <dt>Class</dt><dd>Creative Developer</dd>
+    <dt>Guild</dt><dd>Studio Name</dd>
+    <dt>Status</dt><dd class="ok">Open for hire</dd>
+  </dl>
+  <div class="stats">
+    <div><span>Frontend</span><i style="--v:95%"></i></div>
+    <div><span>WebGL</span><i style="--v:82%"></i></div>
+    <div><span>Design</span><i style="--v:76%"></i></div>
+    <div><span>Backend</span><i style="--v:68%"></i></div>
+  </div>
+</aside>
+
+<main class="center">
+  <h1>I build interactive worlds for the web.</h1>
+  <p>Drag the core. Pick a quest on the right to see what I've shipped.</p>
+</main>
+
+<section class="panel" id="panel" aria-live="polite"></section>
+
+<footer class="hint">Move your mouse to look around · Press 1–4 to switch panels</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script type="module" src="./js/data.js"></script>
+<script type="module" src="./js/scene.js"></script>
+<script type="module" src="./js/ui.js"></script>
+</body>
+</html>

@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name | Front-end Developer / UI Designer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@600;800&family=Montserrat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></symbol>
+  <symbol id="i-git" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
+  <symbol id="i-in" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><path d="M2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></symbol>
+</svg>
+
+<header class="top">
+  <a class="logo" href="#home" aria-label="Home">
+    <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"><path d="M24 4l17 10v20L24 44 7 34V14z"/><path d="M17 18h14M17 30h14M24 18v12"/></svg>
+  </a>
+  <nav aria-label="Main">
+    <a href="#about">About me</a><a href="#skills">Skills</a><a href="#portfolio">Portfolio</a><a class="pill" href="#contact">Contact me</a>
+  </nav>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <div class="dark" aria-hidden="true"></div>
+    <div class="hero-text">
+      <p class="hi">Hi, I am</p>
+      <h1>Your Name</h1>
+      <p class="role">Front-end Developer / UI Designer</p>
+      <div class="icons">
+        <a href="mailto:you@example.com" aria-label="Email"><svg><use href="#i-mail"/></svg></a>
+        <a href="https://github.com/" aria-label="GitHub"><svg><use href="#i-git"/></svg></a>
+        <a href="https://linkedin.com/" aria-label="LinkedIn"><svg><use href="#i-in"/></svg></a>
+      </div>
+    </div>
+    <div class="portrait">
+      <svg viewBox="0 0 100 120" aria-hidden="true"><circle cx="50" cy="40" r="20"/><path d="M6 120c0-30 18-48 44-48s44 18 44 48z"/></svg>
+      <img src="photo.png" alt="Portrait of Your Name" onerror="this.remove()">
+    </div>
+  </section>
+
+  <section id="about" class="band light">
+    <div class="wrap two">
+      <div>
+        <h2>About me</h2>
+        <p>Write two or three short sentences about who you are, what you build and what you care about. Keep it friendly and specific.</p>
+        <p>Add one more line about what you are looking for next: a role, freelance work or a collaboration.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Based in</dt><dd>Chennai, India</dd></div>
+        <div><dt>Focus</dt><dd>Interfaces and front-end</dd></div>
+        <div><dt>Experience</dt><dd>Add years or projects</dd></div>
+        <div><dt>Available</dt><dd>Internships and freelance</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="skills" class="band dim">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li><span>HTML &amp; CSS</span><i style="--v:92%"></i></li>
+        <li><span>JavaScript</span><i style="--v:85%"></i></li>
+        <li><span>React</span><i style="--v:78%"></i></li>
+        <li><span>Figma</span><i style="--v:80%"></i></li>
+        <li><span>Python</span><i style="--v:70%"></i></li>
+        <li><span>Git</span><i style="--v:75%"></i></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="portfolio" class="band light">
+    <div class="wrap">
+      <h2>Portfolio</h2>
+      <div class="works">
+        <a class="work" href="#"><span>Project name</span><small>React, Figma</small></a>
+        <a class="work" href="#"><span>Project name</span><small>HTML, CSS, JS</small></a>
+        <a class="work" href="#"><span>Project name</span><small>Python, Flask</small></a>
+        <a class="work" href="#"><span>Project name</span><small>UI design</small></a>
+        <a class="work" href="#"><span>Project name</span><small>React, Node</small></a>
+        <a class="work" href="#"><span>Project name</span><small>Case study</small></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="band black">
+    <div class="wrap center">
+      <h2>Let's talk</h2>
+      <p>Have a project or role in mind? Send me an email and I will reply within two days.</p>
+      <a class="pill big" href="mailto:you@example.com">Contact me</a>
+      <div class="icons on-dark">
+        <a href="mailto:you@example.com" aria-label="Email"><svg><use href="#i-mail"/></svg></a>
+        <a href="https://github.com/" aria-label="GitHub"><svg><use href="#i-git"/></svg></a>
+        <a href="https://linkedin.com/" aria-label="LinkedIn"><svg><use href="#i-in"/></svg></a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>&copy; <span id="yr"></span> Your Name</footer>
+<script>document.getElementById("yr").textContent=new Date().getFullYear();</script>
+</body>
+</html>

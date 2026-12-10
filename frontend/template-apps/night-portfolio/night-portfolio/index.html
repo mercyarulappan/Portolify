@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name Here | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Raleway:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="sky" aria-hidden="true"></canvas>
+<div class="moon" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+<header class="bar">
+  <nav aria-label="Main">
+    <a href="#home">Home</a><a href="#cases">Case Studies</a><a href="#testimonials">Testimonials</a><a href="#work">Recent work</a><a href="#contact">Get In Touch</a>
+  </nav>
+  <div class="social"><a href="#">LinkedIn</a><a href="#">Behance</a><a href="#">Twitter</a></div>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h1>Your Name Here</h1>
+      <p>Intro text: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+      <a class="cta" href="#contact">Let's get started</a>
+    </div>
+    <div class="photo">
+      <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="38" r="17"/><path d="M14 100c0-24 15-38 36-38s36 14 36 38z"/></svg>
+      <img src="photo.jpg" alt="Portrait of Your Name Here" onerror="this.remove()">
+    </div>
+  </section>
+
+  <section class="worked" aria-label="Worked with">
+    <p>Worked with</p>
+    <ul><li>ClickUp</li><li>Dropbox</li><li>Paychex</li><li>Elastic</li><li>Stripe</li></ul>
+  </section>
+
+  <section id="cases">
+    <h2>Case Studies</h2>
+    <div class="grid">
+      <article class="card"><h3>Project one</h3><p>The problem, what you did, and the result in two or three lines.</p><b>+42% sign-ups</b></article>
+      <article class="card"><h3>Project two</h3><p>The problem, what you did, and the result in two or three lines.</p><b>3x faster load time</b></article>
+      <article class="card"><h3>Project three</h3><p>The problem, what you did, and the result in two or three lines.</p><b>10k monthly users</b></article>
+    </div>
+  </section>
+
+  <section id="testimonials">
+    <h2>Testimonials</h2>
+    <div class="grid">
+      <blockquote class="card"><p>Short quote about how great it was to work with you.</p><footer>Client name, Company</footer></blockquote>
+      <blockquote class="card"><p>Short quote about the results you delivered.</p><footer>Client name, Company</footer></blockquote>
+      <blockquote class="card"><p>Short quote about your communication and speed.</p><footer>Client name, Company</footer></blockquote>
+    </div>
+  </section>
+
+  <section id="work">
+    <h2>Recent work</h2>
+    <div class="grid work">
+      <a class="tile" href="#"><span>Project name</span></a>
+      <a class="tile" href="#"><span>Project name</span></a>
+      <a class="tile" href="#"><span>Project name</span></a>
+      <a class="tile" href="#"><span>Project name</span></a>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Get In Touch</h2>
+    <p>Have a project in mind? Send a message and I will reply within two days.</p>
+    <a class="cta" href="mailto:you@example.com">Email me</a>
+  </section>
+</main>
+<footer class="foot">&copy; <span id="yr"></span> Your Name Here</footer>
+<script type="module" src="./script.js"></script>
+</body>
+</html>

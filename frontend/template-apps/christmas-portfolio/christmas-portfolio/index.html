@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Your Name Here | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@700&family=Nunito:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+<div class="lights" id="lights" aria-hidden="true"></div>
+
+<header class="bar">
+  <a class="brand" href="#home">Your Name</a>
+  <nav aria-label="Main"><a href="#home">Home</a><a href="#gifts">Projects</a><a href="#skills">Skills</a><a href="#cards">Kind words</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main>
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <p class="greet">Season's greetings, I'm</p>
+      <h1>Your Name Here</h1>
+      <p class="intro">Intro text: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+      <a class="cta" href="#contact">Let's work together</a>
+    </div>
+    <div class="wreath">
+      <div class="photo">
+        <svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="38" r="17"/><path d="M14 100c0-24 15-38 36-38s36 14 36 38z"/></svg>
+        <img src="photo.jpg" alt="Portrait of Your Name Here" onerror="this.remove()">
+      </div>
+      <i class="berry b1"></i><i class="berry b2"></i><i class="berry b3"></i><i class="berry b4"></i>
+      <span class="bow" aria-hidden="true"></span>
+    </div>
+  </section>
+
+  <section id="gifts">
+    <h2>Projects, gift-wrapped</h2>
+    <div class="grid">
+      <article class="gift red"><h3>Project one</h3><p>What it is, what you did and the result, in two or three lines.</p><b>+42% sign-ups</b></article>
+      <article class="gift gold"><h3>Project two</h3><p>What it is, what you did and the result, in two or three lines.</p><b>3x faster load time</b></article>
+      <article class="gift green"><h3>Project three</h3><p>What it is, what you did and the result, in two or three lines.</p><b>10k monthly users</b></article>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills on the tree</h2>
+    <ul class="baubles">
+      <li class="o1">Python</li><li class="o2">React</li><li class="o3">SQL</li><li class="o4">Design</li><li class="o2">Git</li><li class="o1">Machine Learning</li><li class="o3">Figma</li><li class="o4">Writing</li>
+    </ul>
+  </section>
+
+  <section id="cards">
+    <h2>Kind words</h2>
+    <div class="grid">
+      <blockquote class="xcard"><p>Short quote about how great it was to work with you.</p><footer>Client name, Company</footer></blockquote>
+      <blockquote class="xcard"><p>Short quote about the results you delivered.</p><footer>Client name, Company</footer></blockquote>
+      <blockquote class="xcard"><p>Short quote about your communication and speed.</p><footer>Client name, Company</footer></blockquote>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Get in touch</h2>
+    <p>Have a project in mind for the new year? Send a note and I will reply within two days.</p>
+    <a class="cta" href="mailto:you@example.com">Email me</a>
+    <div class="social"><a href="#">LinkedIn</a><a href="#">GitHub</a><a href="#">Behance</a></div>
+  </section>
+</main>
+<footer class="foot">Happy holidays &middot; &copy; <span id="yr"></span> Your Name Here</footer>
+<script type="module" src="./script.js"></script>
+</body>
+</html>
